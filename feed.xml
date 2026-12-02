@@ -6,13 +6,21 @@
     <link>https://img0001.github.io/morning-brief/</link>
     <description>每天十分鐘：經濟、世界局勢、時政、顯卡配件、科技前沿。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:08:27 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:08:39 +0000</lastBuildDate>
     <itunes:author>狗修金</itunes:author>
     <itunes:summary>每天十分鐘：經濟、世界局勢、時政、顯卡配件、科技前沿。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
     <itunes:image href="https://img0001.github.io/morning-brief/cover.jpg"/>
     <image><url>https://img0001.github.io/morning-brief/cover.jpg</url><title>晨間簡報</title><link>https://img0001.github.io/morning-brief/</link></image>
     <itunes:category text="News"/>
+    <item>
+      <title>2026-12-02 晨間簡報</title>
+      <description>經濟、世界局勢、時政、顯卡配件、科技前沿</description>
+      <pubDate>Wed, 02 Dec 2026 00:30:00 +0000</pubDate>
+      <guid isPermaLink="false">2fdb2947c657c191235b675a5013c5b5</guid>
+      <enclosure url="https://img0001.github.io/morning-brief/audio/2026-12-02-0808.mp3" length="6598155" type="audio/mpeg"/>
+      <itunes:duration>13:44</itunes:duration>
+    </item>
     <item>
       <title>2026-12-01 晨間簡報</title>
       <description>經濟、世界局勢、時政、顯卡配件、科技前沿</description>
